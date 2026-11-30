@@ -27,7 +27,8 @@ All agents are implemented with Stable-Baselines3 \cite{raffin2021sb3} on a Gymn
 
 \subsubsection{Evaluation Protocol}
 Every method is evaluated with the common script \texttt{evaluate.py} over 100 episodes with seeds 1000--1099. Results are reported as mean $\pm$ standard deviation over the three training seeds.
-
+\subsubsection{Software and Hardware}
+The environment and agents were implemented in Python using Stable-Baselines3 2.3.2, Gymnasium 0.29.1, PyTorch 2.3.0, NumPy 1.26.4, Pandas 2.2.2 and Matplotlib 3.8.4. The demo uses Streamlit 1.35.0. Exact versions are pinned in \texttt{requirements.txt}. Experiments were run on TODO (CPU/GPU, RAM, operating system).
 \subsubsection{Hyperparameters}
 \begin{table}[t]
 \centering
