@@ -1,1 +1,21 @@
-This is the conclusion placeholder.
+\subsection{Summary}
+% TODO (after Day 8): add the main result with one number, e.g. best algorithm and its improvement over the best baseline.
+This work studied reinforcement learning for speed control of a battery-powered rotary-wing UAV. We built a simulation environment that couples a rotary-wing power model with a battery model covering state of charge, the Peukert effect, a 1-RC Thevenin circuit, thermal dynamics and degradation stress. DQN, PPO, SAC and TD3 were trained on this environment and compared against baseline policies under a common evaluation protocol.
+
+\subsection{Assumptions}
+All experiments are carried out in simulation on the frozen environment \texttt{env-v1}. The battery and power models are simplified representations of real hardware, and the wind and payload conditions follow the ranges defined in the experimental setup.
+
+\subsection{Limitations}
+The results are obtained in simulation only, and no real UAV flight tests were performed. Each algorithm was trained with three seeds, which limits the statistical strength of the comparison. The battery model uses simplified thermal and degradation dynamics, and the study considers a single rotary-wing UAV configuration.
+
+\subsection{Future Work}
+Future work includes validating the policies on real hardware, using more realistic wind models, evaluating more seeds and UAV configurations, and extending the approach to multiple UAVs and to safe RL with explicit battery constraints.
+
+\subsection{Contributions of Each Member}
+\begin{itemize}
+  \item \textbf{Laxmi:} repository and documentation, experimental setup, references, conclusion and proofreading.
+  \item \textbf{Nikita:} report lead, literature review, introduction, related work, plots and tables, abstract and final merge.
+  \item \textbf{Deva:} MDP formulation, reward, baselines, common evaluator, SAC and TD3 training, and ablation study.
+  \item \textbf{Ujwal:} UAV power model, environment integration, DQN training and Streamlit demo.
+  \item \textbf{Yash Raj:} battery model, PPO training, results and discussion.
+\end{itemize}
